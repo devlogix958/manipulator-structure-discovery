@@ -1,0 +1,66 @@
+running egg_info
+creating ../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info
+writing ../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info/PKG-INFO
+writing dependency_links to ../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info/dependency_links.txt
+writing entry points to ../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info/entry_points.txt
+writing requirements to ../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info/requires.txt
+writing top-level names to ../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info/top_level.txt
+writing manifest file '../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info/SOURCES.txt'
+reading manifest file '../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info/SOURCES.txt'
+writing manifest file '../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/user/ros2_ws/build/gp_manipulator_synth/build
+creating /home/user/ros2_ws/build/gp_manipulator_synth/build/lib
+creating /home/user/ros2_ws/build/gp_manipulator_synth/build/lib/gp_manipulator_synth
+copying gp_manipulator_synth/fitness.py -> /home/user/ros2_ws/build/gp_manipulator_synth/build/lib/gp_manipulator_synth
+copying gp_manipulator_synth/kinematics.py -> /home/user/ros2_ws/build/gp_manipulator_synth/build/lib/gp_manipulator_synth
+copying gp_manipulator_synth/scenes.py -> /home/user/ros2_ws/build/gp_manipulator_synth/build/lib/gp_manipulator_synth
+copying gp_manipulator_synth/genetic.py -> /home/user/ros2_ws/build/gp_manipulator_synth/build/lib/gp_manipulator_synth
+copying gp_manipulator_synth/urdf_builder.py -> /home/user/ros2_ws/build/gp_manipulator_synth/build/lib/gp_manipulator_synth
+copying gp_manipulator_synth/experiments.py -> /home/user/ros2_ws/build/gp_manipulator_synth/build/lib/gp_manipulator_synth
+copying gp_manipulator_synth/synth_node.py -> /home/user/ros2_ws/build/gp_manipulator_synth/build/lib/gp_manipulator_synth
+copying gp_manipulator_synth/config.py -> /home/user/ros2_ws/build/gp_manipulator_synth/build/lib/gp_manipulator_synth
+copying gp_manipulator_synth/plots.py -> /home/user/ros2_ws/build/gp_manipulator_synth/build/lib/gp_manipulator_synth
+copying gp_manipulator_synth/__init__.py -> /home/user/ros2_ws/build/gp_manipulator_synth/build/lib/gp_manipulator_synth
+running install
+running install_lib
+creating /home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages/gp_manipulator_synth
+copying /home/user/ros2_ws/build/gp_manipulator_synth/build/lib/gp_manipulator_synth/fitness.py -> /home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages/gp_manipulator_synth
+copying /home/user/ros2_ws/build/gp_manipulator_synth/build/lib/gp_manipulator_synth/kinematics.py -> /home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages/gp_manipulator_synth
+copying /home/user/ros2_ws/build/gp_manipulator_synth/build/lib/gp_manipulator_synth/scenes.py -> /home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages/gp_manipulator_synth
+copying /home/user/ros2_ws/build/gp_manipulator_synth/build/lib/gp_manipulator_synth/genetic.py -> /home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages/gp_manipulator_synth
+copying /home/user/ros2_ws/build/gp_manipulator_synth/build/lib/gp_manipulator_synth/urdf_builder.py -> /home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages/gp_manipulator_synth
+copying /home/user/ros2_ws/build/gp_manipulator_synth/build/lib/gp_manipulator_synth/experiments.py -> /home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages/gp_manipulator_synth
+copying /home/user/ros2_ws/build/gp_manipulator_synth/build/lib/gp_manipulator_synth/synth_node.py -> /home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages/gp_manipulator_synth
+copying /home/user/ros2_ws/build/gp_manipulator_synth/build/lib/gp_manipulator_synth/config.py -> /home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages/gp_manipulator_synth
+copying /home/user/ros2_ws/build/gp_manipulator_synth/build/lib/gp_manipulator_synth/plots.py -> /home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages/gp_manipulator_synth
+copying /home/user/ros2_ws/build/gp_manipulator_synth/build/lib/gp_manipulator_synth/__init__.py -> /home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages/gp_manipulator_synth
+byte-compiling /home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages/gp_manipulator_synth/fitness.py to fitness.cpython-312.pyc
+byte-compiling /home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages/gp_manipulator_synth/kinematics.py to kinematics.cpython-312.pyc
+byte-compiling /home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages/gp_manipulator_synth/scenes.py to scenes.cpython-312.pyc
+byte-compiling /home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages/gp_manipulator_synth/genetic.py to genetic.cpython-312.pyc
+byte-compiling /home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages/gp_manipulator_synth/urdf_builder.py to urdf_builder.cpython-312.pyc
+byte-compiling /home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages/gp_manipulator_synth/experiments.py to experiments.cpython-312.pyc
+byte-compiling /home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages/gp_manipulator_synth/synth_node.py to synth_node.cpython-312.pyc
+byte-compiling /home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages/gp_manipulator_synth/config.py to config.cpython-312.pyc
+byte-compiling /home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages/gp_manipulator_synth/plots.py to plots.cpython-312.pyc
+byte-compiling /home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages/gp_manipulator_synth/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /home/user/ros2_ws/install/gp_manipulator_synth/share
+creating /home/user/ros2_ws/install/gp_manipulator_synth/share/ament_index
+creating /home/user/ros2_ws/install/gp_manipulator_synth/share/ament_index/resource_index
+creating /home/user/ros2_ws/install/gp_manipulator_synth/share/ament_index/resource_index/packages
+copying resource/gp_manipulator_synth -> /home/user/ros2_ws/install/gp_manipulator_synth/share/ament_index/resource_index/packages
+creating /home/user/ros2_ws/install/gp_manipulator_synth/share/gp_manipulator_synth
+copying package.xml -> /home/user/ros2_ws/install/gp_manipulator_synth/share/gp_manipulator_synth
+creating /home/user/ros2_ws/install/gp_manipulator_synth/share/gp_manipulator_synth/launch
+copying launch/synth_visualize.launch.py -> /home/user/ros2_ws/install/gp_manipulator_synth/share/gp_manipulator_synth/launch
+creating /home/user/ros2_ws/install/gp_manipulator_synth/share/gp_manipulator_synth/rviz
+copying rviz/gp_config.rviz -> /home/user/ros2_ws/install/gp_manipulator_synth/share/gp_manipulator_synth/rviz
+running install_egg_info
+Copying ../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info to /home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages/gp_manipulator_synth-1.0.0-py3.12.egg-info
+running install_scripts
+Installing experiments script to /home/user/ros2_ws/install/gp_manipulator_synth/lib/gp_manipulator_synth
+Installing synth_node script to /home/user/ros2_ws/install/gp_manipulator_synth/lib/gp_manipulator_synth
+writing list of installed files to '/home/user/ros2_ws/build/gp_manipulator_synth/install.log'

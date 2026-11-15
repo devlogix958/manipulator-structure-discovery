@@ -1,0 +1,28 @@
+[1.124s] Invoking command in '/home/user/ros2_ws/build/gp_manipulator_synth': PYTHONPATH=/home/user/ros2_ws/build/gp_manipulator_synth/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/user/ros2_ws/build/gp_manipulator_synth/build --no-deps symlink_data
+[1.356s] running develop
+[1.510s] running egg_info
+[1.510s] creating gp_manipulator_synth.egg-info
+[1.524s] writing gp_manipulator_synth.egg-info/PKG-INFO
+[1.525s] writing dependency_links to gp_manipulator_synth.egg-info/dependency_links.txt
+[1.525s] writing entry points to gp_manipulator_synth.egg-info/entry_points.txt
+[1.525s] writing requirements to gp_manipulator_synth.egg-info/requires.txt
+[1.525s] writing top-level names to gp_manipulator_synth.egg-info/top_level.txt
+[1.525s] writing manifest file 'gp_manipulator_synth.egg-info/SOURCES.txt'
+[1.554s] reading manifest file 'gp_manipulator_synth.egg-info/SOURCES.txt'
+[1.555s] writing manifest file 'gp_manipulator_synth.egg-info/SOURCES.txt'
+[1.570s] running build_ext
+[1.571s] Creating /home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages/gp-manipulator-synth.egg-link (link to .)
+[1.571s] Installing synth_node script to /home/user/ros2_ws/install/gp_manipulator_synth/lib/gp_manipulator_synth
+[1.571s] 
+[1.571s] Installed /home/user/ros2_ws/build/gp_manipulator_synth
+[1.571s] running symlink_data
+[1.571s] creating /home/user/ros2_ws/install/gp_manipulator_synth/share/ament_index
+[1.571s] creating /home/user/ros2_ws/install/gp_manipulator_synth/share/ament_index/resource_index
+[1.571s] creating /home/user/ros2_ws/install/gp_manipulator_synth/share/ament_index/resource_index/packages
+[1.571s] symbolically linking /home/user/ros2_ws/build/gp_manipulator_synth/resource/gp_manipulator_synth -> /home/user/ros2_ws/install/gp_manipulator_synth/share/ament_index/resource_index/packages
+[1.571s] symbolically linking /home/user/ros2_ws/build/gp_manipulator_synth/package.xml -> /home/user/ros2_ws/install/gp_manipulator_synth/share/gp_manipulator_synth
+[1.571s] creating /home/user/ros2_ws/install/gp_manipulator_synth/share/gp_manipulator_synth/launch
+[1.572s] symbolically linking /home/user/ros2_ws/build/gp_manipulator_synth/launch/synth_visualize.launch.py -> /home/user/ros2_ws/install/gp_manipulator_synth/share/gp_manipulator_synth/launch
+[1.572s] creating /home/user/ros2_ws/install/gp_manipulator_synth/share/gp_manipulator_synth/rviz
+[1.572s] symbolically linking /home/user/ros2_ws/build/gp_manipulator_synth/rviz/gp_config.rviz -> /home/user/ros2_ws/install/gp_manipulator_synth/share/gp_manipulator_synth/rviz
+[1.601s] Invoked command in '/home/user/ros2_ws/build/gp_manipulator_synth' returned '0': PYTHONPATH=/home/user/ros2_ws/build/gp_manipulator_synth/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/user/ros2_ws/build/gp_manipulator_synth/build --no-deps symlink_data

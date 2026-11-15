@@ -1,0 +1,6 @@
+source;share/gp_manipulator_synth/hook/pythonpath.ps1
+source;share/gp_manipulator_synth/hook/pythonpath.dsv
+source;share/gp_manipulator_synth/hook/pythonpath.sh
+source;share/gp_manipulator_synth/hook/ament_prefix_path.ps1
+source;share/gp_manipulator_synth/hook/ament_prefix_path.dsv
+source;share/gp_manipulator_synth/hook/ament_prefix_path.sh

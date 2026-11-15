@@ -1,0 +1,113 @@
+<?xml version="1.0" ?>
+<robot name="gp_synthesized_arm">
+  <material name="mat_base">
+    <color rgba="0.25 0.25 0.28 1.0"/>
+  </material>
+  <material name="mat_joint">
+    <color rgba="0.90 0.75 0.15 1.0"/>
+  </material>
+  <material name="mat_ee">
+    <color rgba="0.95 0.10 0.85 1.0"/>
+  </material>
+  <material name="mat_red">
+    <color rgba="0.85 0.22 0.22 1.0"/>
+  </material>
+  <material name="mat_green">
+    <color rgba="0.22 0.78 0.35 1.0"/>
+  </material>
+  <material name="mat_blue">
+    <color rgba="0.20 0.45 0.88 1.0"/>
+  </material>
+  <link name="base_link">
+    <visual>
+      <origin xyz="0 0 0.0500" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.07" length="0.1000"/>
+      </geometry>
+      <material name="mat_base"/>
+    </visual>
+  </link>
+  <joint name="joint_1" type="revolute">
+    <parent link="base_link"/>
+    <child link="link_1"/>
+    <origin xyz="0 0 0.1000" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-3.1416" upper="3.1416" effort="50" velocity="3"/>
+  </joint>
+  <link name="link_1">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.042"/>
+      </geometry>
+      <material name="mat_joint"/>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.0681" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.028" length="0.1362"/>
+      </geometry>
+      <material name="mat_red"/>
+    </visual>
+  </link>
+  <joint name="joint_2" type="revolute">
+    <parent link="link_1"/>
+    <child link="link_2"/>
+    <origin xyz="0 0 0.1362" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-3.1416" upper="3.1416" effort="50" velocity="3"/>
+  </joint>
+  <link name="link_2">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.042"/>
+      </geometry>
+      <material name="mat_joint"/>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.2469" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.028" length="0.4938"/>
+      </geometry>
+      <material name="mat_green"/>
+    </visual>
+  </link>
+  <joint name="joint_3" type="revolute">
+    <parent link="link_2"/>
+    <child link="link_3"/>
+    <origin xyz="0 0 0.4938" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-3.1416" upper="3.1416" effort="50" velocity="3"/>
+  </joint>
+  <link name="link_3">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.042"/>
+      </geometry>
+      <material name="mat_joint"/>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.1731" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.028" length="0.3463"/>
+      </geometry>
+      <material name="mat_red"/>
+    </visual>
+  </link>
+  <joint name="ee_fixed_joint" type="fixed">
+    <parent link="link_3"/>
+    <child link="ee_link"/>
+    <origin xyz="0 0 0.3463" rpy="0 0 0"/>
+  </joint>
+  <link name="ee_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.045"/>
+      </geometry>
+      <material name="mat_ee"/>
+    </visual>
+  </link>
+</robot>

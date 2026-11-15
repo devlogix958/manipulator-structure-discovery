@@ -1,0 +1,20 @@
+running egg_info
+writing ../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info/PKG-INFO
+writing dependency_links to ../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info/dependency_links.txt
+writing entry points to ../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info/entry_points.txt
+writing requirements to ../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info/requires.txt
+writing top-level names to ../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info/top_level.txt
+reading manifest file '../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info/SOURCES.txt'
+writing manifest file '../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+running install_egg_info
+removing '/home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages/gp_manipulator_synth-1.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info to /home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages/gp_manipulator_synth-1.0.0-py3.12.egg-info
+running install_scripts
+Installing experiments script to /home/user/ros2_ws/install/gp_manipulator_synth/lib/gp_manipulator_synth
+Installing synth_node script to /home/user/ros2_ws/install/gp_manipulator_synth/lib/gp_manipulator_synth
+writing list of installed files to '/home/user/ros2_ws/build/gp_manipulator_synth/install.log'

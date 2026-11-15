@@ -1,0 +1,32 @@
+[0.842s] Invoking command in '/home/user/ros2_ws/src/gp_manipulator_synth': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/user/ros2_ws/build/gp_manipulator_synth/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/gp_manipulator_synth build --build-base /home/user/ros2_ws/build/gp_manipulator_synth/build install --record /home/user/ros2_ws/build/gp_manipulator_synth/install.log --install-scripts $base/lib/gp_manipulator_synth --single-version-externally-managed install_data
+[1.034s] running egg_info
+[1.034s] creating ../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info
+[1.048s] writing ../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info/PKG-INFO
+[1.048s] writing dependency_links to ../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info/dependency_links.txt
+[1.048s] writing entry points to ../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info/entry_points.txt
+[1.048s] writing requirements to ../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info/requires.txt
+[1.048s] writing top-level names to ../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info/top_level.txt
+[1.048s] writing manifest file '../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info/SOURCES.txt'
+[1.062s] reading manifest file '../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info/SOURCES.txt'
+[1.062s] writing manifest file '../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info/SOURCES.txt'
+[1.062s] running build
+[1.062s] running install
+[1.067s] running install_data
+[1.067s] creating /home/user/ros2_ws/install/gp_manipulator_synth/share
+[1.067s] creating /home/user/ros2_ws/install/gp_manipulator_synth/share/ament_index
+[1.067s] creating /home/user/ros2_ws/install/gp_manipulator_synth/share/ament_index/resource_index
+[1.067s] creating /home/user/ros2_ws/install/gp_manipulator_synth/share/ament_index/resource_index/packages
+[1.068s] copying resource/gp_manipulator_synth -> /home/user/ros2_ws/install/gp_manipulator_synth/share/ament_index/resource_index/packages
+[1.068s] creating /home/user/ros2_ws/install/gp_manipulator_synth/share/gp_manipulator_synth
+[1.068s] copying package.xml -> /home/user/ros2_ws/install/gp_manipulator_synth/share/gp_manipulator_synth
+[1.068s] creating /home/user/ros2_ws/install/gp_manipulator_synth/share/gp_manipulator_synth/launch
+[1.068s] copying launch/synth_visualize.launch.py -> /home/user/ros2_ws/install/gp_manipulator_synth/share/gp_manipulator_synth/launch
+[1.068s] creating /home/user/ros2_ws/install/gp_manipulator_synth/share/gp_manipulator_synth/rviz
+[1.068s] copying rviz/gp_config.rviz -> /home/user/ros2_ws/install/gp_manipulator_synth/share/gp_manipulator_synth/rviz
+[1.068s] running install_egg_info
+[1.097s] Copying ../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info to /home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages/gp_manipulator_synth-1.0.0-py3.12.egg-info
+[1.097s] running install_scripts
+[1.191s] Installing experiments script to /home/user/ros2_ws/install/gp_manipulator_synth/lib/gp_manipulator_synth
+[1.192s] Installing synth_node script to /home/user/ros2_ws/install/gp_manipulator_synth/lib/gp_manipulator_synth
+[1.192s] writing list of installed files to '/home/user/ros2_ws/build/gp_manipulator_synth/install.log'
+[1.215s] Invoked command in '/home/user/ros2_ws/src/gp_manipulator_synth' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/user/ros2_ws/build/gp_manipulator_synth/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/gp_manipulator_synth build --build-base /home/user/ros2_ws/build/gp_manipulator_synth/build install --record /home/user/ros2_ws/build/gp_manipulator_synth/install.log --install-scripts $base/lib/gp_manipulator_synth --single-version-externally-managed install_data
