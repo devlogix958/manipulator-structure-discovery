@@ -1,12 +1,13 @@
-"""Plots fitness history for reporting."""
-
 import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import matplotlib.pyplot as plt
+
+plt.rcParams["axes.unicode_minus"] = False
+plt.rcParams["font.family"] = "DejaVu Sans"
 
 def plot_fitness(groups, path, title):
-    """Plots fitness and error histories. groups = {label: [history1, ...]}. Lines = mean, shaded = min/max."""
     fig, (ax_fit, ax_err) = plt.subplots(1, 2, figsize=(12, 4.5))
     
     for label, histories in groups.items():

@@ -1,4 +1,3 @@
-
 import xml.dom.minidom as minidom
 import xml.etree.ElementTree as ET
 from gp_manipulator_synth.kinematics import BASE_HEIGHT, JOINT_LIMIT
@@ -7,7 +6,7 @@ from gp_manipulator_synth.kinematics import BASE_HEIGHT, JOINT_LIMIT
 AXIS_XYZ = {"X": "1 0 0", "Y": "0 1 0", "Z": "0 0 1"}
 
 
-# RGBA color palette
+
 COLORS = {
     "mat_base": "0.25 0.25 0.28 1.0",   # Dark gray base
     "mat_joint": "0.08 0.08 0.08 1.0",  # Black joints

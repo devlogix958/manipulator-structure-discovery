@@ -1,11 +1,11 @@
 import json
 import os
+import time
 from ament_index_python.packages import get_package_share_directory
 from launch import LaunchDescription
 from launch.actions import DeclareLaunchArgument, OpaqueFunction
 from launch.substitutions import LaunchConfiguration
 from launch_ros.actions import Node
-
 
 def setup(context):
     from gp_manipulator_synth.config import CFG
@@ -21,8 +21,9 @@ def setup(context):
                mutation_rate=float(arg("mutation_rate")), seed=int(arg("seed")))
 
     scene = get_scene(scenario)
-    best, history = run_gp(lambda g: evaluate(g, scene, cfg), cfg, log=print)   # эволюция, потом RViz
-    print("\nЛучший:", describe(best))
+    best, history = run_gp(lambda g: evaluate(g, scene, cfg), cfg, log=print)
+
+    print("\nNajlepší:", describe(best))
 
     out = os.path.join(os.path.expanduser(arg("out")), scenario)
     os.makedirs(out, exist_ok=True)
@@ -31,9 +32,15 @@ def setup(context):
     json.dump({"scenario": scenario, "genes": best["genes"], "angles": best["angles"],
                "fitness": best["fitness"]}, open(result_file, "w"), indent=2)
     open(os.path.join(out, "best_robot.urdf"), "w").write(urdf)
+    
+    # Генерация уникального имени для графика с текущим временем
+    time_str = time.strftime("%H-%M-%S")
+    file_name = f"fitness_{time_str}.png"
+    
     plot_fitness({f"{scenario}, mutation={cfg['mutation_rate']}": [history]},
-                 os.path.join(out, "fitness.png"), f"Сценарий: {scenario}")
-    print("График и файлы:", out)
+                 os.path.join(out, file_name), f"Scenario: {scenario}")
+    
+    print("Graf a súbory:", out)
 
     rviz_cfg = os.path.join(get_package_share_directory("gp_manipulator_synth"), "rviz", "gp_config.rviz")
     return [
@@ -43,7 +50,6 @@ def setup(context):
              parameters=[{"result_file": result_file}]),
         Node(package="rviz2", executable="rviz2", arguments=["-d", rviz_cfg], output="screen"),
     ]
-
 
 def generate_launch_description():
     return LaunchDescription([

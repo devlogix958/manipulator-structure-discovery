@@ -1,7 +1,3 @@
-"""Headless experiment runner for generating reports and plots.
-Example: ros2 run gp_manipulator_synth experiments --scenario window --param mutation_rate --values 0.1 0.4 0.7 --runs 3
-"""
-
 import argparse
 import json
 import os
@@ -25,7 +21,7 @@ def run_experiments():
     groups = {}
     run_logs = []
     
-    # Run loop over varied parameter values (or just one baseline run)
+  
     param_values = args.values if args.param else [None]
     
     for value in param_values:

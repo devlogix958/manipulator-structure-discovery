@@ -1,0 +1,25 @@
+[0.604s] Invoking command in '/home/user/ros2_ws/src/gp_manipulator_synth': PYTHONPATH=/home/user/ros2_ws/build/gp_manipulator_synth/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/gp_manipulator_synth build --build-base /home/user/ros2_ws/build/gp_manipulator_synth/build install --record /home/user/ros2_ws/build/gp_manipulator_synth/install.log --install-scripts $base/lib/gp_manipulator_synth --single-version-externally-managed install_data
+[0.797s] running egg_info
+[0.812s] writing ../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info/PKG-INFO
+[0.812s] writing dependency_links to ../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info/dependency_links.txt
+[0.812s] writing entry points to ../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info/entry_points.txt
+[0.812s] writing requirements to ../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info/requires.txt
+[0.812s] writing top-level names to ../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info/top_level.txt
+[0.841s] reading manifest file '../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info/SOURCES.txt'
+[0.842s] writing manifest file '../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info/SOURCES.txt'
+[0.842s] running build
+[0.842s] running build_py
+[0.842s] copying gp_manipulator_synth/config.py -> /home/user/ros2_ws/build/gp_manipulator_synth/build/lib/gp_manipulator_synth
+[0.842s] running install
+[0.847s] running install_lib
+[0.861s] copying /home/user/ros2_ws/build/gp_manipulator_synth/build/lib/gp_manipulator_synth/config.py -> /home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages/gp_manipulator_synth
+[0.862s] byte-compiling /home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages/gp_manipulator_synth/config.py to config.cpython-312.pyc
+[0.863s] running install_data
+[0.863s] running install_egg_info
+[0.878s] removing '/home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages/gp_manipulator_synth-1.0.0-py3.12.egg-info' (and everything under it)
+[0.878s] Copying ../../build/gp_manipulator_synth/gp_manipulator_synth.egg-info to /home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages/gp_manipulator_synth-1.0.0-py3.12.egg-info
+[0.879s] running install_scripts
+[0.976s] Installing experiments script to /home/user/ros2_ws/install/gp_manipulator_synth/lib/gp_manipulator_synth
+[0.977s] Installing viewer script to /home/user/ros2_ws/install/gp_manipulator_synth/lib/gp_manipulator_synth
+[0.977s] writing list of installed files to '/home/user/ros2_ws/build/gp_manipulator_synth/install.log'
+[1.002s] Invoked command in '/home/user/ros2_ws/src/gp_manipulator_synth' returned '0': PYTHONPATH=/home/user/ros2_ws/build/gp_manipulator_synth/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/ros2_ws/install/gp_manipulator_synth/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/gp_manipulator_synth build --build-base /home/user/ros2_ws/build/gp_manipulator_synth/build install --record /home/user/ros2_ws/build/gp_manipulator_synth/install.log --install-scripts $base/lib/gp_manipulator_synth --single-version-externally-managed install_data

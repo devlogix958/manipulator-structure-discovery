@@ -1,3 +1,0 @@
-[console_scripts]
-experiments = gp_manipulator_synth.experiments:main
-viewer = gp_manipulator_synth.viewer:main

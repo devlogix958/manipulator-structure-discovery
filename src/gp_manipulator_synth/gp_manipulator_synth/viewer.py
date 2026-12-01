@@ -1,5 +1,3 @@
-"""ROS 2 Node for visualization. Only displays the result (movement, targets, obstacles). No algorithm logic here."""
-
 import json
 import numpy as np
 import rclpy
@@ -9,7 +7,6 @@ from visualization_msgs.msg import Marker, MarkerArray
 from gp_manipulator_synth.scenes import get_scene, box_center_size
 
 def create_marker(ns, marker_id, marker_type, position, scale, rgba, stamp):
-    """Creates a visualization_msgs/Marker with given properties."""
     marker = Marker()
     marker.header.frame_id = "base_link"
     marker.header.stamp = stamp
@@ -35,7 +32,6 @@ def create_marker(ns, marker_id, marker_type, position, scale, rgba, stamp):
     return marker
 
 class ViewerNode(Node):
-    """ROS 2 Node to visualize the synthesized manipulator, targets, and obstacles."""
     
     def __init__(self):
         super().__init__("viewer")
@@ -60,7 +56,6 @@ class ViewerNode(Node):
         self.get_logger().info(f"Loaded scenario '{data['scenario']}' with {self.num_links} links.")
 
     def timer_callback(self):
-        """Timer callback for animation step."""
         segment_duration = self.move_duration + self.pause_duration
         current_tick = self.tick % (segment_duration * len(self.angles))
         
