@@ -33,7 +33,7 @@ def setup(context):
                "fitness": best["fitness"]}, open(result_file, "w"), indent=2)
     open(os.path.join(out, "best_robot.urdf"), "w").write(urdf)
     
-    # Генерация уникального имени для графика с текущим временем
+
     time_str = time.strftime("%H-%M-%S")
     file_name = f"fitness_{time_str}.png"
     
@@ -54,8 +54,8 @@ def setup(context):
 def generate_launch_description():
     return LaunchDescription([
         DeclareLaunchArgument("scenario", default_value="points"),
-        DeclareLaunchArgument("generations", default_value="40"),
-        DeclareLaunchArgument("pop_size", default_value="35"),
+        DeclareLaunchArgument("generations", default_value="150"),
+        DeclareLaunchArgument("pop_size", default_value="150"),
         DeclareLaunchArgument("mutation_rate", default_value="0.4"),
         DeclareLaunchArgument("seed", default_value="0"),
         DeclareLaunchArgument("out", default_value="~/gp_results"),
