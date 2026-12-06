@@ -143,8 +143,8 @@ ros2 launch gp_manipulator_synth experiment.launch.py scenario:=window
 | Argument | Default | Description |
 | :--- | :--- | :--- |
 | `scenario` | `points` | Workspace scenario (`points`, `pole`, `window`) |
-| `generations` | `150` | Number of evolutionary generations |
+| `generations` | `250` | Number of evolutionary generations |
 | `pop_size` | `150` | Population size per generation |
-| `mutation_rate` | `0.4` | Probability of genome mutation |
+| `mutation_rate` | `0.5` | Probability of genome mutation |
 | `seed` | `0` | Random seed for reproducibility |
 | `out` | `~/gp_results` | Output directory for generated URDF, JSON, and plots |
