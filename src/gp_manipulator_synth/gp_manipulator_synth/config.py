@@ -1,7 +1,7 @@
 CFG = {
     # Algorithm parameters
     "pop_size": 150,
-    "generations": 40,
+    "generations": 250,
     "mutation_rate": 0.5,
     "crossover_rate": 0.75,
     "tournament_k": 3,
@@ -13,7 +13,7 @@ CFG = {
     
     # System & Logging
     "seed": 0,
-    "log_every": 5,
+    "log_every": 10,
     
     # Physical constraints
     "min_links": 2,

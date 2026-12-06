@@ -2,3 +2,8 @@
 # VS Code local databases
 **/.vscode/
 **/browse.vc.db
+
+# ROS 2 / colcon build artifacts
+build/
+install/
+log/
