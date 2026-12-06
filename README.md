@@ -45,13 +45,14 @@ Summary of multi-seed evaluation (`Seeds 0..4`) across all three workspaces:
 Reaching target points in free space with minimal link count and zero collisions.
 
 <p align="center">
-  <b>RViz 2 Simulation (GIF)</b><br><br>
-  <!-- INSERT POINTS GIF HERE: media/points_demo.gif -->
+  <b>RViz 2 Simulation </b><br><br>
+  <img width="650" height="570" alt="screencast_2026-12-05" src="https://github.com/user-attachments/assets/a66d5d78-8a04-4413-8af8-9d62d6761d69" />
+
 </p>
 
 <p align="center">
   <b>Fitness and Error Convergence Plot</b><br><br>
-  <!-- INSERT POINTS FITNESS PLOT HERE: media/fitness_points.png -->
+  <img width="2100" height="825" alt="seeds_comparison" src="https://github.com/user-attachments/assets/29522c2e-86cb-44a1-b16b-a2d2688ca110" />
 </p>
 
 ### 2. Scenario: `pole` (Vertical Obstacle Avoidance)
@@ -59,13 +60,15 @@ Reaching target points in free space with minimal link count and zero collisions
 Reaching targets across a vertical barrier without collisions along the motion trajectory.
 
 <p align="center">
-  <b>RViz 2 Simulation (GIF)</b><br><br>
-  <!-- INSERT POLE GIF HERE: media/pole_demo.gif -->
+  <b>RViz 2 Simulation </b><br><br>
+  <img width="650" height="570" alt="screencast_2026-12-06" src="https://github.com/user-attachments/assets/0e5e95bb-9e47-4b53-aaef-ad0043847c36" />
+
 </p>
 
 <p align="center">
   <b>Fitness and Error Convergence Plot</b><br><br>
-  <!-- INSERT POLE FITNESS PLOT HERE: media/fitness_pole.png -->
+<img width="2100" height="825" alt="seeds_comparison" src="https://github.com/user-attachments/assets/4fb65687-1cf4-4168-8244-63e4b76fb2a6" />
+
 </p>
 
 ### 3. Scenario: `window` (Narrow Passage Problem)
@@ -73,13 +76,13 @@ Reaching targets across a vertical barrier without collisions along the motion t
 Passing through a window opening to reach targets and retracting safely with zero collisions.
 
 <p align="center">
-  <b>RViz 2 Simulation (GIF)</b><br><br>
-  <!-- INSERT WINDOW GIF HERE: media/window_demo.gif -->
+  <b>RViz 2 Simulation </b><br><br>
+  [Screencast from 2026-12-06 12-06-28.webm](https://github.com/user-attachments/assets/ad472a95-f81e-4970-86e7-d52896255ff6)
 </p>
 
 <p align="center">
   <b>Fitness and Error Convergence Plot</b><br><br>
-  <!-- INSERT WINDOW FITNESS PLOT HERE: media/fitness_window.png -->
+<img width="2100" height="825" alt="seeds_comparison" src="https://github.com/user-attachments/assets/915f41f7-3ca9-4e0a-b69c-0c7c806c90d9" />
 </p>
 
 ---
