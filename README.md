@@ -1,92 +1,85 @@
-# GP Manipulator Synth 
+# GP Manipulator Synth (`gp_manipulator_synth`)
 
 Evolutionary synthesis of serial robot manipulator morphology and kinematics in ROS 2 Jazzy.
 
-This project addresses the automated structural design (topology and link parameters) of a robotic manipulator tailored to specific 3D workspaces with obstacles. Instead of manually selecting degrees of freedom (DOF), joint axes, and link lengths, the algorithm evolves an optimal kinematic chain capable of reaching all target points while avoiding collisions along the entire motion trajectory.
+This project automates structural design (joint count, rotational axes, and link lengths) for serial manipulators operating in 3D environments with obstacles. Instead of manually fixing degrees of freedom (DOF) and link dimensions, the algorithm evolves kinematic topologies that reach all target points while avoiding collisions along point-to-point trajectories.
 
 ---
 
 ## Methodology and Algorithmic Core
 
-The system uses a **Variable-Length Genetic Algorithm (VLGA)**, applying principles of **Genetic Programming (GP)** to morphological evolution:
+The framework uses a **Variable-Length Genetic Algorithm (VLGA)** applying **Genetic Programming (GP)** principles to robot morphology:
 
-* **Genome Representation:** Each individual is a variable-length list of genes (bounded between `min_links` and `max_links`). Every gene encodes a rotational joint axis (`X`, `Y`, or `Z`) and a link length $L \in [L_{\min}, L_{\max}]$.
-* **Structural and Parametric Operators:** Evolution explores both topology and geometry through structural mutations (adding a new joint or deleting an existing joint), axis mutations, continuous Gaussian perturbations of link lengths, and one-point crossover.
-* **Inverse Kinematics (IK):** Target joint configurations are computed numerically via non-linear least squares (`scipy.optimize.least_squares` using the Trust Region Reflective algorithm with joint limit bounds $[-\pi, \pi]$).
-* **Continuous Trajectory Collision Checking:** Collision detection evaluates not only static poses at target points, but also the interpolated joint-space path ($q_{\text{start}} \to q_{\text{end}}$) against 3D Axis-Aligned Bounding Boxes (AABB).
-* **Stagnation Recovery:** To escape local minima in constrained environments (such as narrow passages), the population undergoes a diversity shake (`population shake`) by injecting random immigrants whenever the best fitness stagnates for a specified number of generations.
+* **Genome Representation:** Each individual is a sequence of genes bounded by `min_links` and `max_links`. Each gene specifies a joint rotation axis (`X`, `Y`, or `Z`) and link length $L \in [L_{\min}, L_{\max}]$.
+* **Evolutionary Operators:** Combines structural mutations (adding or removing joints), axis mutations, continuous link-length perturbations, and crossover to search both topology and geometry.
+* **Inverse Kinematics (IK):** Target joint vectors are solved numerically using non-linear least squares (`scipy.optimize.least_squares` with Trust Region Reflective bounds).
+* **Continuous Trajectory Collision Checking:** Evaluates both target poses and interpolated joint-space transitions ($q_{\text{start}} \to q_{\text{end}}$) against 3D Axis-Aligned Bounding Boxes (AABB).
+* **Stagnation Recovery:** Applies diversity injections (`population shake`) when fitness stagnates across generations to escape local minima.
 
 ### Objective Function
 
-The fitness function minimizes a weighted sum of penalties (lower is better):
+The fitness function minimizes a weighted penalty cost (lower is better):
 
 $$F = w_{\text{dist}} \cdot \bar{e}_{\text{pos}} + w_{\text{col}} \cdot N_{\text{collisions}} + w_{\text{len}} \cdot \max(0, L_{\text{total}} - L_{\max}) + w_{\text{links}} \cdot N_{\text{links}} + w_{\text{motion}} \cdot \Delta q$$
 
-where:
-* $\bar{e}_{\text{pos}}$ — mean Euclidean position error across all targets,
-* $N_{\text{collisions}}$ — total number of colliding segments along the trajectory,
-* $L_{\text{total}}$ — total arm length ($L_{\max}$ is the maximum allowed threshold),
-* $N_{\text{links}}$ — total number of joints/links,
-* $\Delta q$ — penalty regularizing excessive joint displacements between consecutive targets.
+where $\bar{e}_{\text{pos}}$ is the mean target position error, $N_{\text{collisions}}$ is the number of colliding trajectory segments, $L_{\text{total}}$ is total manipulator length ($L_{\max}$ is the maximum allowed length), $N_{\text{links}}$ is the joint count, and $\Delta q$ penalizes large joint motion between targets.
 
 ---
 
-## Experimental Scenarios and Results
+## Multi-Seed Benchmark Summary
 
-Below are the results for three benchmark workspaces of increasing complexity. Each section displays the synthesized manipulator executing the task in **RViz 2** alongside the evolutionary convergence plots (Best Fitness and Mean Target Error on a logarithmic scale).
+Summary of multi-seed evaluation (`Seeds 0..4`) across all three workspaces:
+
+| Scenario | Best Seed | Best Fitness | Target Error | Joints | Collisions | Best Genotype |
+| :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| `points` | Seed 4 | 5.24 | 0.18 mm | 4 | 0 | `[Y:0.18m] -> [Z:0.45m] -> [Y:0.48m] -> [Z:0.49m]` |
+| `pole` | Seed 0 | 9.34 | 0.06 mm | 7 | 0 | `[X:0.48m] -> [Y:0.10m] -> [Z:0.21m] -> [Z:0.16m] -> [X:0.12m] -> [X:0.38m] -> [Z:0.14m]` |
+| `window` | Seed 2 | 5.46 | 0.09 mm | 5 | 0 | `[X:0.60m] -> [Y:0.10m] -> [Y:0.10m] -> [X:0.48m] -> [Y:0.26m]` |
+
+---
+
+## Experimental Scenarios and Media
 
 ### 1. Scenario: `points` (Unconstrained Workspace)
 
-* **Objective:** Reach 5 spatially distributed target points in free 3D space while minimizing the number of links and total manipulator length.
-* **Outcome:** The algorithm rapidly converges to a compact 4-DOF kinematic structure with a mean positioning error below **0.2 mm** and zero collisions.
+Reaching target points in free space with minimal link count and zero collisions.
 
 <p align="center">
   <b>RViz 2 Simulation (GIF)</b><br><br>
-  <img width="480" height="401" alt="Code_Generated_Image" src="https://github.com/user-attachments/assets/90f3492b-f328-4080-acac-f2429b0c74c3" />
-
-</p>
-
-<p align="center">
-<b>Fitness and Error Convergence Plot</b><br><br>
-<img width="1800" height="675" alt="fitness_14-23-44" src="https://github.com/user-attachments/assets/78f9c10d-d251-4544-92d3-4eb5a520b80f" />
-</p>
-
----
-
-### 2. Scenario: `pole` (Obstacle Avoidance)
-
-* **Objective:** Sequentially reach targets located on opposite sides of a vertical barrier without colliding with the obstacle during point-to-point transitions.
-* **Outcome:** As shown in the convergence plot, the evolutionary process escapes local minima at generations 82 and 142 by restructuring the joint axes to arch over the obstacle, reducing target error from over 100 mm down to **0.6 mm** with zero collisions.
-
-<p align="center">
-<b>RViz 2 Simulation (GIF)</b><br><br>
-<img width="480" height="398" alt="Code_Generated_Image(2)" src="https://github.com/user-attachments/assets/c27be558-9999-4764-9c1f-a956f10d3f7b" />
-
-</p>
-
-<p align="center">
-<b>Fitness and Error Convergence Plot</b><br><br>
-<img width="1800" height="675" alt="fitness_14-01-48" src="https://github.com/user-attachments/assets/488e1cb5-956f-4aa4-a5a0-db5cac187931" />
-
-</p>
-
----
-
-### 3. Scenario: `window` (Narrow Passage Problem)
-
-* **Objective:** Guide the end-effector from the front of a wall through a narrow window opening, reach multiple targets behind the wall, and safely retract the arm back through the opening.
-* **Outcome:** The algorithm synthesizes a redundant manipulator capable of folding its intermediate joints in front of the wall and extending the end-effector linearly through the aperture. Final mean target error stabilizes at **~0.27 mm** with zero obstacle collisions.
-
-<p align="center"> 
-<b>RViz 2 Simulation (GIF)</b><br><br>
-<img width="480" height="398" alt="Code_Generated_Image(1)" src="https://github.com/user-attachments/assets/2e788268-a91a-4bba-a7a1-c93a7966b5ea" />
-
+  <!-- INSERT POINTS GIF HERE: media/points_demo.gif -->
 </p>
 
 <p align="center">
   <b>Fitness and Error Convergence Plot</b><br><br>
-<img width="1800" height="675" alt="fitness_13-33-48" src="https://github.com/user-attachments/assets/66e1fc5d-ce78-40f6-a1a9-a6341cbd0a48" />
+  <!-- INSERT POINTS FITNESS PLOT HERE: media/fitness_points.png -->
+</p>
 
+### 2. Scenario: `pole` (Vertical Obstacle Avoidance)
+
+Reaching targets across a vertical barrier without collisions along the motion trajectory.
+
+<p align="center">
+  <b>RViz 2 Simulation (GIF)</b><br><br>
+  <!-- INSERT POLE GIF HERE: media/pole_demo.gif -->
+</p>
+
+<p align="center">
+  <b>Fitness and Error Convergence Plot</b><br><br>
+  <!-- INSERT POLE FITNESS PLOT HERE: media/fitness_pole.png -->
+</p>
+
+### 3. Scenario: `window` (Narrow Passage Problem)
+
+Passing through a window opening to reach targets and retracting safely with zero collisions.
+
+<p align="center">
+  <b>RViz 2 Simulation (GIF)</b><br><br>
+  <!-- INSERT WINDOW GIF HERE: media/window_demo.gif -->
+</p>
+
+<p align="center">
+  <b>Fitness and Error Convergence Plot</b><br><br>
+  <!-- INSERT WINDOW FITNESS PLOT HERE: media/fitness_window.png -->
 </p>
 
 ---
