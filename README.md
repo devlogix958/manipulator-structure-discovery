@@ -1,4 +1,4 @@
-# GP Manipulator Synth (`gp_manipulator_synth`)
+# GP Manipulator Synth 
 
 Evolutionary synthesis of serial robot manipulator morphology and kinematics in ROS 2 Jazzy.
 
