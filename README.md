@@ -22,7 +22,12 @@ The fitness function minimizes a weighted penalty cost (lower is better):
 
 $$F = w_{\text{dist}} \cdot \bar{e}_{\text{pos}} + w_{\text{col}} \cdot N_{\text{collisions}} + w_{\text{len}} \cdot \max(0, L_{\text{total}} - L_{\max}) + w_{\text{links}} \cdot N_{\text{links}} + w_{\text{motion}} \cdot \Delta q$$
 
-where $\bar{e}_{\text{pos}}$ is the mean target position error, $N_{\text{collisions}}$ is the number of colliding trajectory segments, $L_{\text{total}}$ is total manipulator length ($L_{\max}$ is the maximum allowed length), $N_{\text{links}}$ is the joint count, and $\Delta q$ penalizes large joint motion between targets.
+where:
+* $\bar{e}_{\mathrm{pos}}$ — mean Euclidean position error across all targets,
+* $N_{\mathrm{col}}$ — total number of colliding segments along the trajectory,
+* $L_{\mathrm{total}}$ — total manipulator length ($L_{\mathrm{max}}$ is the maximum allowed length),
+* $N_{\mathrm{links}}$ — joint count,
+* $\Delta q$ — penalty for large joint motion between consecutive targets.
 
 ---
 
