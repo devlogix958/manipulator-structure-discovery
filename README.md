@@ -82,7 +82,7 @@ Passing through a window opening to reach targets and retracting safely with zer
 
 <p align="center">
   <b>RViz 2 Simulation </b><br><br>
-  <img width="640" height="561" alt="screencast" src="https://github.com/user-attachments/assets/14d29535-5407-4321-ab34-2eee4fa703bc" />
+<img width="720" height="631" alt="screencast" src="https://github.com/user-attachments/assets/4f959c99-860d-472b-89e1-6292028f11e2" />
 
 </p>
 
