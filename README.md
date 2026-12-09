@@ -1,4 +1,4 @@
-#Manipulator Synth 
+# Manipulator Synth 
 
 Evolutionary synthesis of serial robot manipulator morphology and kinematics in ROS 2 Jazzy.
 
